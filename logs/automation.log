@@ -336,3 +336,15 @@
 11:04:05.401 [main] INFO  testCases.TC001_AccountRegistrationTest - ***** finished TC001_AccountRegistrationTest *****
 11:04:09.082 [main] INFO  testCases.TC002_LoginTest - *******Starting TC_002_LoginTest********
 11:04:11.024 [main] INFO  testCases.TC002_LoginTest - *******Finished TC_002_LoginTest********
+15:03:18.881 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\lenovo\OneDrive\Desktop\Selenium Testing\OpencartDemo\testng.xml"
+15:03:19.319 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\lenovo\OneDrive\Desktop\Selenium Testing\OpencartDemo\testng.xml
+
+15:03:26.859 [main] INFO  testCases.TC001_AccountRegistrationTest - ***** Starting TC001_AccountRegistrationTest *****
+15:03:27.181 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on MyAccount Link
+15:03:27.727 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on Register Link
+15:03:27.732 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing customer details...
+15:03:29.308 [main] INFO  testCases.TC001_AccountRegistrationTest - Validating expected message..
+15:03:29.356 [main] INFO  testCases.TC001_AccountRegistrationTest - ***** finished TC001_AccountRegistrationTest *****
+15:03:32.643 [main] INFO  testCases.TC002_LoginTest - *******Starting TC_002_LoginTest********
+15:03:34.691 [main] INFO  testCases.TC002_LoginTest - *******Finished TC_002_LoginTest********
