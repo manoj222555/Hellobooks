@@ -29,7 +29,7 @@
    <parameter name="browser" value="firefox"/>
    
     <classes>
-      <class name="testCases.TC001_AccountRegistrationTest"/>
+      <class name="testCases.TC001_Signup"/>
     </classes>
   </test> <!-- Test -->
 </suite> <!-- Suite -->

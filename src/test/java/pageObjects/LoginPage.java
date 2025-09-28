@@ -10,17 +10,17 @@ public class LoginPage extends BasePage{
 		super(driver);
 	}
 	
-	@FindBy(xpath="//input[@id='input-email']")
-	WebElement txtEmailAddress;
+	@FindBy(xpath="//input[@id='input_your_working_email']")
+	WebElement txtEmail;
 	
-	@FindBy(xpath="//input[@id='input-password']")
+	@FindBy(xpath="//input[@id='input_password']")
 	WebElement txtPassword;
 	
-	@FindBy(xpath="//input[@value='Login']")
-	WebElement btnLogin;
+	@FindBy(xpath="//div[@class='text-nowrap']")
+	WebElement btnSignin;
 	
 	public void setEmail(String email) {
-		txtEmailAddress.sendKeys(email);
+		txtEmail.sendKeys(email);
 	}
 	
 	public void setPassword(String pwd) {
@@ -28,7 +28,7 @@ public class LoginPage extends BasePage{
 	}
 	
 	public void clickLogin() {
-		btnLogin.click();
+		btnSignin.click();
 	}
 
 	
